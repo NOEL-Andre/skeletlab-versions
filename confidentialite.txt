@@ -1,0 +1,88 @@
+# Politique de confidentialité
+
+_Dernière mise à jour : 17 décembre 2026_
+
+SkeletLab est conçu pour que vos projets restent chez vous. Cette page dit précisément quelles données quittent votre ordinateur, quand, vers qui, et pourquoi. Elle s’applique à l’application de bureau SkeletLab et au site https://noel-andre.github.io/skeletlab-versions.
+
+Responsable du traitement : André Noël. Pour le joindre : [formulaire de contact](https://andre-noel.fr/#contact).
+
+## En bref
+
+- Vos projets, devis, cahiers des charges, clients et réglages sont enregistrés uniquement sur votre ordinateur. L’Éditeur n’y a jamais accès.
+- L’application se connecte à Internet pour trois choses seulement : vérifier votre clé (pendant la bêta : télécharger la liste des clés révoquées), rechercher les mises à jour (désactivable) et, si vous l’activez, envoyer des rapports d’erreur anonymes.
+- Pas de compte à créer, pas de publicité, pas de mesure d’audience, pas de revente de données.
+
+## 1. Vos projets restent sur votre ordinateur
+
+Les projets sont des fichiers dans un dossier de votre ordinateur (par défaut ~/SkeletLab), et les sauvegardes automatiques vont dans le dossier que vous choisissez. Rien de tout cela n’est envoyé à l’Éditeur.
+
+Deux cas où des données de vos projets peuvent sortir de votre ordinateur, toujours à votre initiative :
+
+- Exports et partages : quand vous exportez un fichier (PDF, Word, CSV, JSON…) et l’envoyez à quelqu’un.
+- Connecteur IA (MCP) : si vous branchez un assistant d’IA (par exemple Claude Desktop) sur SkeletLab, cet assistant lit et modifie vos projets, et les transmet au fournisseur de l’IA selon les conditions de ce fournisseur. Le connecteur est désactivé tant que vous ne l’avez pas installé vous-même.
+
+## 2. Bêta, achat et licence
+
+Demande d’invitation. La demande d’invitation à la bêta se fait par un formulaire du site andre-noel.fr ([page de SkeletLab](https://andre-noel.fr/skeletlab#invitation)). Les données saisies (nom, e-mail, message) sont traitées selon la [politique de confidentialité de andre-noel.fr](https://andre-noel.fr/politique-de-confidentialite), pour vous répondre et vous envoyer votre invitation.
+
+Clé bêta. La clé bêta envoyée avec l’invitation contient votre nom et votre e-mail, signés par l’Éditeur. Elle est vérifiée sur votre ordinateur, sans connexion, et y reste enregistrée pour être affichée dans les Réglages : elle n’est envoyée nulle part. L’Éditeur garde de son côté la liste des clés émises (numéro, nom, e-mail, dates de validité), pour pouvoir les renouveler ou les révoquer.
+
+_Base légale : exécution du contrat (votre participation à la bêta). Conservation : jusqu’à la fin de la bêta, puis 1 an pour répondre à d’éventuelles questions, sauf si vous devenez client._
+
+Liste de révocation. Environ une fois par semaine, et à l’activation d’une clé, l’application télécharge la liste des clés révoquées à l’adresse https://noel-andre.github.io/skeletlab-versions/revocations.json. Elle n’envoie rien d’autre que la requête elle-même : ni votre clé, ni votre nom, ni votre e-mail. Comme pour toute connexion, votre adresse IP est visible par GitHub, Inc., qui héberge cette liste et ces pages (GitHub Pages). La vérification se fait ensuite sur votre ordinateur.
+
+Achat. Pendant la bêta, rien n’est vendu et aucune donnée de paiement n’est collectée. Les conditions de vente et le prestataire de paiement seront précisés sur cette page avant l’ouverture de la vente, avec les données que ce prestataire traitera et la façon dont les licences seront vérifiées.
+
+Essai gratuit. Pour qu’un essai ne redémarre pas à chaque réinstallation, la date de début de l’essai est enregistrée sur votre ordinateur, signée avec un identifiant de la machine (fourni par le système). Cet identifiant ne quitte jamais votre ordinateur.
+
+## 3. Mises à jour
+
+Quand l’option « Mises à jour automatiques » est active (réglage par défaut), l’application recherche une nouvelle version peu après son lancement puis toutes les 6 heures, sur GitHub (GitHub, Inc., filiale de Microsoft), où les versions sont publiées. Cette requête transmet votre adresse IP, ainsi que la version de l’application et votre système dans l’en-tête technique de la requête. Aucun identifiant personnel, aucune donnée de projet.
+
+Vous pouvez désactiver cette option dans Réglages › Mises à jour : l’application ne fait alors plus aucune recherche d’elle-même.
+
+_Base légale : intérêt légitime (vous proposer les corrections de bugs et de sécurité). GitHub traite ces données selon sa [déclaration de confidentialité](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement) ; les transferts vers les États-Unis sont encadrés par le Data Privacy Framework UE–États-Unis._
+
+## 4. Rapports d’erreur (désactivés par défaut)
+
+Les erreurs de l’application sont notées dans un journal sur votre ordinateur (Réglages › Mises à jour › « Ouvrir le journal des erreurs »). Vous pouvez le lire, et le joindre vous-même à un message au support.
+
+Aucun rapport d’erreur n’est envoyé automatiquement par cette version de l’application. Si un envoi facultatif est ajouté, il sera désactivé par défaut et décrit ici avant d’être proposé.
+
+## 5. Support
+
+Le support se contacte par le [formulaire de contact](https://andre-noel.fr/#contact) du site andre-noel.fr, dont la [politique de confidentialité](https://andre-noel.fr/politique-de-confidentialite) s’applique aussi. Si vous écrivez au support, nous utilisons votre e-mail et le contenu de votre message (et le journal d’erreurs, si vous le joignez) pour vous répondre. Ces échanges sont conservés 3 ans après le dernier contact, puis supprimés.
+
+_Base légale : intérêt légitime (répondre à votre demande) ou exécution du contrat._
+
+## 6. Site
+
+Les pages SkeletLab (https://noel-andre.github.io/skeletlab-versions) ne déposent aucun cookie et n’utilisent aucun outil de mesure d’audience ni de publicité. Elles sont hébergées par GitHub, Inc. (GitHub Pages), qui enregistre, comme tout serveur web, des journaux techniques (adresse IP, page demandée, date, navigateur) pour la sécurité du service, selon sa [déclaration de confidentialité](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement). La [présentation de SkeletLab](https://andre-noel.fr/skeletlab) et les formulaires d’invitation et de contact sont sur le site andre-noel.fr, dont la [politique de confidentialité](https://andre-noel.fr/politique-de-confidentialite) s’applique à ces formulaires.
+
+Les installeurs se téléchargent depuis GitHub (Releases du dépôt des versions) : GitHub voit alors votre adresse IP.
+
+
+
+## 7. SkeletLab Cloud
+
+L’abonnement SkeletLab Cloud (synchronisation, partage client) n’existe pas encore. Quand il sera proposé, il sera facultatif, et cette politique sera complétée avant son lancement : les données stockées en ligne, l’hébergeur et les durées de conservation y seront précisés.
+
+## 8. Destinataires et sous-traitants
+
+| Destinataire | Rôle | Données |
+| --- | --- | --- |
+| GitHub, Inc. (États-Unis) | Publication des versions et des mises à jour ; hébergement de ces pages et de la liste de révocation (GitHub Pages) | IP, version de l’app, système, journaux techniques des pages |
+
+Les transferts hors de l’Union européenne reposent sur le Data Privacy Framework UE–États-Unis ou sur les clauses contractuelles types de la Commission européenne. Vos données ne sont ni vendues ni louées.
+
+## 9. Vos droits
+
+Vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation, de portabilité et d’opposition sur vos données, et du droit de retirer votre consentement à tout moment. Écrivez-nous par le [formulaire de contact](https://andre-noel.fr/#contact) ; nous répondons sous un mois.
+
+Pour les données gardées sur votre ordinateur, vous les contrôlez entièrement : désinstaller l’application et supprimer son dossier les efface.
+
+Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir la CNIL (www.cnil.fr).
+
+## 10. Modifications
+
+Si cette politique change, la nouvelle version est publiée sur cette page avec sa date. Tout nouvel envoi de données sera décrit ici avant d’être ajouté à l’application, et, s’il repose sur votre consentement, désactivé par défaut.

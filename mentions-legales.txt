@@ -1,0 +1,21 @@
+# Mentions légales
+
+Éditeur du site et du logiciel SkeletLab
+André Noël
+Contact : [formulaire de contact](https://andre-noel.fr/#contact)
+TVA non applicable, art. 293 B du CGI
+
+Directeur de la publication : André Noël
+
+Hébergement de ces pages : GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis (GitHub Pages). La présentation de SkeletLab et les formulaires d’invitation et de contact sont sur [andre-noel.fr](https://andre-noel.fr/skeletlab), qui a ses propres mentions légales.
+
+
+Bêta : SkeletLab est actuellement en bêta privée, gratuite et sur invitation ([demander une invitation](https://andre-noel.fr/skeletlab#invitation)), jusqu’au 31 mars 2027.
+
+Vente : pendant la bêta, rien n’est vendu et aucune donnée de paiement n’est collectée. Les conditions de vente et le prestataire de paiement seront précisés sur ces pages avant l’ouverture de la vente.
+
+Propriété intellectuelle : le site, le logiciel SkeletLab, leurs textes, images et marques sont la propriété de l’éditeur. Toute reproduction sans autorisation est interdite.
+
+Données personnelles : voir la [politique de confidentialité](confidentialite.html). Ces pages ne déposent aucun cookie.
+
+Conditions d’utilisation du logiciel : voir le [contrat de licence](cluf.html).
